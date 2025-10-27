@@ -1,1 +1,1 @@
-print('hello word, joão chupetinha 😂😂😂😂😂👌👌👌')
+print('hello word,teste')
